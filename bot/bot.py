@@ -27,6 +27,9 @@ sys.path.insert(0, "/home/hatch/workspace/custom-connectors/custom.telegram-bot/
 from telegram_api import call as api
 
 BASE = os.path.dirname(os.path.abspath(__file__))
+if BASE not in sys.path:
+    sys.path.insert(0, BASE)
+from constants import GAME_PROTOCOL, GAME_PROTOCOL_VERSION, MILITARY_UNLOCK_LEVEL
 STATE_PATH = os.path.join(BASE, "state.json")
 OWNER_GOLD = 50_000_000_000
 OWNER_LEVEL = 40

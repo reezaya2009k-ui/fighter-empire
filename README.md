@@ -85,3 +85,9 @@ Type `فایتر` in the bot to open the main menu, or tap **👉 الان چی�
 <sub>Real over decorative — working systems, clean interfaces, honest limits.</sub>
 
 </div>
+
+## Protocol constants
+
+Game and Mini App sync metadata lives in `bot/constants.py`. The bot imports
+`GAME_PROTOCOL_VERSION` and `MILITARY_UNLOCK_LEVEL` from that module, keeping
+protocol compatibility separate from player balances and economy tuning.
