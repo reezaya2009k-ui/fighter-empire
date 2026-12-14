@@ -1,0 +1,8 @@
+.env
+*.log
+state.json
+state.json.*
+__pycache__/
+node_modules/
+app.db
+*.bak*
